@@ -1,0 +1,239 @@
+{
+  "personal": {
+    "name": "Parikshith S",
+    "title": ".NET Full Stack Developer",
+    "email": "parikshithanil000@gmail.com",
+    "phone": "+918139822095",
+    "linkedin": "https://www.linkedin.com/in/parikshith-anil",
+    "github": "https://github.com",
+    "location": "Kollam, Kerala",
+    "objective": "Motivated Full Stack Developer with hands-on experience in building and maintaining scalable web applications using .NET technologies. Proficient in front-end and back-end development, database management, and REST API integration. Passionate about problem-solving and eager to contribute to innovative projects while continuously enhancing technical expertise."
+  },
+  "skills": [
+    {
+      "name": "oracle",
+      "category": "Databases",
+      "icon": "SiOracle"
+    },
+    {
+      "name": "C#",
+      "category": "Languages",
+      "icon": "SiCsharp"
+    },
+    {
+      "name": "SQL",
+      "category": "Languages",
+      "icon": "SiPostgresql"
+    },
+    {
+      "name": "JavaScript",
+      "category": "Languages",
+      "icon": "SiJavascript"
+    },
+    {
+      "name": "TypeScript",
+      "category": "Languages",
+      "icon": "SiTypescript"
+    },
+    {
+      "name": "Jquery",
+      "category": "Languages",
+      "icon": "SiJquery"
+    },
+    {
+      "name": "C",
+      "category": "Languages",
+      "icon": "SiC"
+    },
+    {
+      "name": "Dart",
+      "category": "Languages",
+      "icon": "SiDart"
+    },
+    {
+      "name": "Git",
+      "category": "Languages",
+      "icon": "SiGit"
+    },
+    {
+      "name": "GitHub",
+      "category": "Languages",
+      "icon": "SiGithub"
+    },
+    {
+      "name": "Version Control",
+      "category": "Languages",
+      "icon": "SiGit"
+    },
+    {
+      "name": "Java Fundamentals",
+      "category": "Languages",
+      "icon": "SiOpenjdk"
+    },
+    {
+      "name": ".NET Core",
+      "category": "Frameworks",
+      "icon": "SiDotnet"
+    },
+    {
+      "name": "ASP.NET MVC",
+      "category": "Frameworks",
+      "icon": "SiDotnet"
+    },
+    {
+      "name": "Entity Framework",
+      "category": "Frameworks",
+      "icon": "SiDotnet"
+    },
+    {
+      "name": "Flutter",
+      "category": "Frameworks",
+      "icon": "SiFlutter"
+    },
+    {
+      "name": "Angular",
+      "category": "Frameworks",
+      "icon": "SiAngular"
+    },
+    {
+      "name": "Gen AI",
+      "category": "Frameworks",
+      "icon": "SiOpenai"
+    },
+    {
+      "name": "HTML5",
+      "category": "Web Technologies",
+      "icon": "html.png"
+    },
+    {
+      "name": "CSS3",
+      "category": "Web Technologies",
+      "icon": "css.png"
+    },
+    {
+      "name": "Bootstrap",
+      "category": "Web Technologies",
+      "icon": "SiBootstrap"
+    },
+    {
+      "name": "MSSQL",
+      "category": "Databases",
+      "icon": "SiMicrosoftsqlserver"
+    },
+    {
+      "name": "MYSQL",
+      "category": "Databases",
+      "icon": "mysql.png"
+    },
+    {
+      "name": "MongoDB",
+      "category": "Databases",
+      "icon": "mongodb.png"
+    },
+    {
+      "name": "Quick Learner",
+      "category": "Soft Skills",
+      "icon": ""
+    },
+    {
+      "name": "Communication Skills",
+      "category": "Soft Skills",
+      "icon": ""
+    },
+    {
+      "name": "Problem Solving",
+      "category": "Soft Skills",
+      "icon": ""
+    },
+    {
+      "name": "Confidence",
+      "category": "Soft Skills",
+      "icon": ""
+    }
+  ],
+  "experience": [
+    {
+      "company": "Distinct Infotech Solutions",
+      "role": "Junior software developer(.NET)",
+      "duration": "27/01/2026 – Present",
+      "location": "Kochi",
+      "description": [
+        "Developing and maintaining web applications using ASP.NET, C#, .NET Framework/.NET Core, WebForms, SQL Server, oracle, dream coder and JavaScript.",
+        "Working on AML screening, transaction monitoring, remittance, and foreign exchange modules, implementing business requirements and regulatory validations.",
+        "Troubleshooting production issues, integrating third-party APIs, and optimizing database operations to ensure reliable application performance."
+      ]
+    },
+    {
+      "company": "samle",
+      "role": "Developer",
+      "duration": "2026 - Present",
+      "location": "Location",
+      "description": [
+        "Key responsibility or achievement"
+      ]
+    },
+    {
+      "company": "Quest Innovative Solutions Pvt",
+      "role": ".Net Trainee",
+      "duration": "07/2025 – 01/2026",
+      "location": "Trivandrum",
+      "description": [
+        "Completed internship program focused on Dot Net Full Stack Web Development.",
+        "Gained hands-on experience in building and maintaining web applications using .NET technologies.",
+        "Worked on front-end and back-end development, understanding the complete software development life cycle, and collaborating with senior developers to deliver scalable and efficient solutions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "SANCHARI – Smart Transit System",
+      "category": "AI-Assisted Projects",
+      "description": "Independently conceptualized and developed a browser-based Smart Transit System using AI tools across the full development lifecycle. Designed role-based authentication with admin-controlled transit data management and passenger-friendly data access. Implemented core modules for bus, route, stop, and trip scheduling focused on real-world public transport use cases. Deployed on Vercel.",
+      "link": "https://sanchari-kerala.vercel.app",
+      "image": "/projects/project-3.png"
+    },
+    {
+      "title": "E-Shop Management System",
+      "category": "Internship Projects",
+      "description": "Developed a full-stack e-commerce management system using ASP.NET Core MVC and Entity Framework Core with SQL Server. Implemented role-based authentication and authorization using ASP.NET Core Identity for Admin, Seller, and Customer modules. Designed separate dashboards with real-time data such as orders, products, income, and order status. Built complete order lifecycle management, stock handling, seller approvals, and SMTP email notifications.",
+      "link": "#",
+      "image": "/projects/project-1.png"
+    },
+    {
+      "title": "College Enquiry and Assistance Chatbot",
+      "category": "Academic Projects",
+      "description": "Built an educational chatbot using Flutter to assist students with college-related queries. Designed the chatbot to provide guidance, information, and interactive assistance, improving accessibility for students.",
+      "link": "#",
+      "image": "/projects/project-2.png"
+    },
+    {
+      "title": "Virtual Mouse Using Hand Gestures",
+      "category": "Academic Projects",
+      "description": "Developed a virtual mouse application using Python and Machine Learning, implementing computer vision techniques for real-time hand gesture recognition. Enabled seamless cursor control without physical devices.",
+      "link": "#",
+      "image": "/projects/project-3.png"
+    },
+    {
+      "title": "New Project",
+      "category": "General Projects",
+      "description": "Description of the project.",
+      "link": "#",
+      "image": "/projects/project-1.png"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology (B. Tech) in Computer Science",
+      "institution": "Vidya Academy of Science and Technology, Technical Campus",
+      "location": "Kilimanoor, Trivandrum, Kerala",
+      "duration": "2021 - 2025",
+      "gpa": "CGPA: 7.32/10"
+    }
+  ],
+  "achievements": [
+    "Volunteer in National Service Scheme.",
+    "Coordinated a college-level hackathon program, overseeing planning and execution.",
+    "Participated in various coding competitions.",
+    "Participated in various Workshops."
+  ]
+}

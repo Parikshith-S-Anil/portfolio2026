@@ -5,7 +5,7 @@ import type { PropsWithChildren } from "react";
 import { Footer } from "@/components/main/footer";
 import { Navbar } from "@/components/main/navbar";
 import { StarsCanvas } from "@/components/main/star-background";
-import { siteConfig } from "@/config";
+import { getPortfolioData } from "@/lib/data";
 import { cn } from "@/lib/utils";
 
 import "./globals.css";
@@ -16,9 +16,32 @@ export const viewport: Viewport = {
   themeColor: "#030014",
 };
 
-export const metadata: Metadata = siteConfig;
+export async function generateMetadata(): Promise<Metadata> {
+  const data = getPortfolioData();
+  return {
+    title: `${data.personal.name} | Space Portfolio`,
+    description: data.personal.objective,
+    keywords: [
+      "dotnet",
+      "c#",
+      "fullstack",
+      "developer",
+      "space-portfolio",
+      "portfolio",
+      "react",
+      "nextjs",
+      "typescript",
+    ],
+    authors: {
+      name: data.personal.name,
+      url: data.personal.linkedin,
+    },
+  };
+}
 
 export default function RootLayout({ children }: PropsWithChildren) {
+  const data = getPortfolioData();
+
   return (
     <html lang="en">
       <body
@@ -28,10 +51,11 @@ export default function RootLayout({ children }: PropsWithChildren) {
         )}
       >
         <StarsCanvas />
-        <Navbar />
+        <Navbar personal={data.personal} />
         {children}
-        <Footer />
+        <Footer personal={data.personal} />
       </body>
     </html>
   );
 }
+
