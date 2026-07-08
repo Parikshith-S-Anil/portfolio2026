@@ -47,6 +47,8 @@ Here is the folder structure of this app.
 ```bash
 space-portfolio/
   |- app/
+    |-- admin/
+    |-- api/
     |-- apple-icon.png
     |-- favicon.ico
     |-- globals.css
@@ -61,7 +63,10 @@ space-portfolio/
     |-- index.ts
   |- constants/
     |-- index.ts
+  |- data/
+    |-- portfolio.json
   |- lib/
+    |-- data.ts
     |-- motion.ts
     |-- utils.ts
   |- public/
